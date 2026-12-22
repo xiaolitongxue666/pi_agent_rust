@@ -1,3 +1,7 @@
+会话开始读本文件。若存在 `.agent/`：再读 `.agent/rules/`、`.agent/memory/project.md`、`.agent/memory/decisions.md`。
+决策只写 `.agent/memory/decisions.md`。根 `PROJECT_MEMORY.md` 只指向决策记忆。
+投影文件（`.cursor/rules/agent-*.mdc`、`.claude/rules/`）不要手改。
+
 # AGENTS.md — pi_agent_rust (Pi CLI Coding Agent)
 
 > Guidelines for AI coding agents working in this Rust codebase.

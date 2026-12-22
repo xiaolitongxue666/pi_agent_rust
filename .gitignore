@@ -102,6 +102,9 @@ claude-upgrade-progress.json
 
 # Claude Code IDE config
 .claude/
+!.claude/
+!.claude/rules/
+!.claude/rules/**
 
 # Clippy/lint output logs
 clippy.log
@@ -198,3 +201,15 @@ storage.sqlite3-wal.corrupt-*
 .beads/*.pre_repair_*
 .beads/*.repair_candidate_*
 .beads/*.bak-corrupt
+
+# agent-config gitignore gate
+logs/
+graphify-out/
+.claude-mem/
+temp_args.json
+ERROR.md
+%SystemDrive%/
+%USERPROFILE%/
+.DS_Store
+Thumbs.db
+.project-memory-backups/
